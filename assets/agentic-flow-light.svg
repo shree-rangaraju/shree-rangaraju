@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d">
+  <title id="t">How I structure agent work</title>
+  <desc id="d">A six-step workflow: brief, plan, draft, verify, review and approve. Agents and automated checks handle planning, drafting and verification, with a retry loop from verify back to draft. Humans define the brief, review the result and give explicit sign-off. A guardrail layer of scoped permissions, gated writes, provenance records and regression checks sits underneath every step.</desc>
+  <style>
+    .title { font: 600 18px 'Segoe UI','SF Pro Text','Helvetica Neue',Arial,sans-serif; fill: #0f172a; }
+    .sub   { font: 400 13px 'Segoe UI','SF Pro Text','Helvetica Neue',Arial,sans-serif; fill: #475569; }
+    .num   { font: 500 12px 'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace; fill: #0f766e; }
+    .chip  { font: 600 13px 'Segoe UI','SF Pro Text','Helvetica Neue',Arial,sans-serif; fill: #3b2fc9; }
+    .band  { font: 600 15px 'Segoe UI','SF Pro Text','Helvetica Neue',Arial,sans-serif; fill: #6d5df6; }
+    .lbl   { font: 500 12px 'Cascadia Code','SF Mono',Consolas,'Liberation Mono',monospace; fill: #0f766e; }
+    .flow  { fill: none; stroke: #6d5df6; stroke-width: 2; stroke-linecap: round; stroke-dasharray: 5 5; }
+    .ring  { opacity: 0; }
+    @media (prefers-reduced-motion: no-preference) {
+      .flow { animation: dash 1.6s linear infinite; }
+      .ring { animation: pulse 9s infinite; }
+    }
+    @keyframes dash { to { stroke-dashoffset: -20; } }
+    @keyframes pulse { 0% { opacity: 0; } 4%, 15% { opacity: 1; } 19%, 100% { opacity: 0; } }
+  </style>
+
+  <!-- retry loop from Verify back to Draft -->
+  <path class="flow" d="M801 44 C801 8 596 8 596 44"/>
+  <path d="M591 38 L596 45 L601 38" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text class="lbl" x="698" y="11" text-anchor="middle">retry</text>
+
+  <g transform="translate(0 44)">
+    <rect x="0.5" y="0.5" width="171" height="111" rx="14" fill="#0f172a" fill-opacity="0.04" stroke="#0f172a" stroke-opacity="0.14"/>
+    <rect class="ring" style="animation-delay:0s" x="0.5" y="0.5" width="171" height="111" rx="14" fill="none" stroke="#0f9d8f" stroke-width="2"/>
+    <text class="num" x="18" y="30">01</text>
+    <g transform="translate(146 25)" fill="none" stroke="#0f9d8f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#0f9d8f"><circle cx="0" cy="-3" r="3.6"/><path d="M-7 8 C-7 2 7 2 7 8"/></g>
+    <text class="title" x="18" y="66">Brief</text>
+    <text class="sub" x="18" y="90">Goal and constraints</text>
+  </g>
+  <g transform="translate(205.6 44)">
+    <rect x="0.5" y="0.5" width="171" height="111" rx="14" fill="#0f172a" fill-opacity="0.04" stroke="#0f172a" stroke-opacity="0.14"/>
+    <rect class="ring" style="animation-delay:1.5s" x="0.5" y="0.5" width="171" height="111" rx="14" fill="none" stroke="#6d5df6" stroke-width="2"/>
+    <text class="num" x="18" y="30">02</text>
+    <g transform="translate(146 25)" fill="none" stroke="#6d5df6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#6d5df6"><rect x="-7" y="-6" width="14" height="11" rx="3"/><circle cx="-2.6" cy="-0.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="2.6" cy="-0.5" r="1.1" fill="currentColor" stroke="none"/><path d="M0 -6 V-9"/></g>
+    <text class="title" x="18" y="66">Plan</text>
+    <text class="sub" x="18" y="90">Skills route the work</text>
+  </g>
+  <g transform="translate(411.2 44)">
+    <rect x="0.5" y="0.5" width="171" height="111" rx="14" fill="#0f172a" fill-opacity="0.04" stroke="#0f172a" stroke-opacity="0.14"/>
+    <rect class="ring" style="animation-delay:3s" x="0.5" y="0.5" width="171" height="111" rx="14" fill="none" stroke="#6d5df6" stroke-width="2"/>
+    <text class="num" x="18" y="30">03</text>
+    <g transform="translate(146 25)" fill="none" stroke="#6d5df6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#6d5df6"><rect x="-7" y="-6" width="14" height="11" rx="3"/><circle cx="-2.6" cy="-0.5" r="1.1" fill="currentColor" stroke="none"/><circle cx="2.6" cy="-0.5" r="1.1" fill="currentColor" stroke="none"/><path d="M0 -6 V-9"/></g>
+    <text class="title" x="18" y="66">Draft</text>
+    <text class="sub" x="18" y="90">Agent does the work</text>
+  </g>
+  <g transform="translate(616.8 44)">
+    <rect x="0.5" y="0.5" width="171" height="111" rx="14" fill="#0f172a" fill-opacity="0.04" stroke="#0f172a" stroke-opacity="0.14"/>
+    <rect class="ring" style="animation-delay:4.5s" x="0.5" y="0.5" width="171" height="111" rx="14" fill="none" stroke="#6d5df6" stroke-width="2"/>
+    <text class="num" x="18" y="30">04</text>
+    <g transform="translate(146 25)" fill="none" stroke="#6d5df6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#6d5df6"><circle cx="0" cy="0" r="7"/><path d="M-3.4 0.4 L-1 3 L3.6 -2.6"/></g>
+    <text class="title" x="18" y="66">Verify</text>
+    <text class="sub" x="18" y="90">Automated checks</text>
+  </g>
+  <g transform="translate(822.4 44)">
+    <rect x="0.5" y="0.5" width="171" height="111" rx="14" fill="#0f172a" fill-opacity="0.04" stroke="#0f172a" stroke-opacity="0.14"/>
+    <rect class="ring" style="animation-delay:6s" x="0.5" y="0.5" width="171" height="111" rx="14" fill="none" stroke="#0f9d8f" stroke-width="2"/>
+    <text class="num" x="18" y="30">05</text>
+    <g transform="translate(146 25)" fill="none" stroke="#0f9d8f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#0f9d8f"><circle cx="0" cy="-3" r="3.6"/><path d="M-7 8 C-7 2 7 2 7 8"/></g>
+    <text class="title" x="18" y="66">Review</text>
+    <text class="sub" x="18" y="90">A human reviews</text>
+  </g>
+  <g transform="translate(1028 44)">
+    <rect x="0.5" y="0.5" width="171" height="111" rx="14" fill="#0f172a" fill-opacity="0.04" stroke="#0f172a" stroke-opacity="0.14"/>
+    <rect class="ring" style="animation-delay:7.5s" x="0.5" y="0.5" width="171" height="111" rx="14" fill="none" stroke="#0f9d8f" stroke-width="2"/>
+    <text class="num" x="18" y="30">06</text>
+    <g transform="translate(146 25)" fill="none" stroke="#0f9d8f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" color="#0f9d8f"><circle cx="0" cy="-3" r="3.6"/><path d="M-7 8 C-7 2 7 2 7 8"/></g>
+    <text class="title" x="18" y="66">Approve</text>
+    <text class="sub" x="18" y="90">Explicit sign-off</text>
+  </g>
+  <path class="flow" d="M179 100 H198.6"/><path d="M193.6 95 L198.6 100 L193.6 105" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow" d="M384.6 100 H404.2"/><path d="M399.2 95 L404.2 100 L399.2 105" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow" d="M590.2 100 H609.8"/><path d="M604.8 95 L609.8 100 L604.8 105" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow" d="M795.8 100 H815.4"/><path d="M810.4 95 L815.4 100 L810.4 105" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="flow" d="M1001.4 100 H1021"/><path d="M1016 95 L1021 100 L1016 105" fill="none" stroke="#6d5df6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- legend -->
+  <g transform="translate(1172 182)" text-anchor="end">
+    <text class="sub" x="0" y="4">Human</text>
+    <circle cx="-52" cy="0" r="4.5" fill="#0f9d8f"/>
+    <text class="sub" x="-74" y="4">Agent or automated</text>
+    <circle cx="-210" cy="0" r="4.5" fill="#6d5df6"/>
+  </g>
+
+  <!-- guardrails -->
+  <rect x="0.5" y="204.5" width="1199" height="100" rx="16" fill="#6d5df6" fill-opacity="0.05" stroke="#6d5df6" stroke-opacity="0.55" stroke-dasharray="6 6"/>
+  <text class="band" x="28" y="242">Guardrails</text>
+  <text class="sub" x="28" y="264">Under every step</text>
+  <rect x="190" y="228" width="170" height="36" rx="18" fill="#6d5df6" fill-opacity="0.14"/><text class="chip" x="275" y="251" text-anchor="middle">Scoped permissions</text>
+  <rect x="374" y="228" width="130" height="36" rx="18" fill="#6d5df6" fill-opacity="0.14"/><text class="chip" x="439" y="251" text-anchor="middle">Gated writes</text>
+  <rect x="518" y="228" width="170" height="36" rx="18" fill="#6d5df6" fill-opacity="0.14"/><text class="chip" x="603" y="251" text-anchor="middle">Provenance records</text>
+  <rect x="702" y="228" width="160" height="36" rx="18" fill="#6d5df6" fill-opacity="0.14"/><text class="chip" x="782" y="251" text-anchor="middle">Regression checks</text>
+  <text class="sub" x="1172" y="251" text-anchor="end">Enforced in code and tests, not only in prompts</text>
+</svg>
