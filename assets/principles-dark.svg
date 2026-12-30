@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 190" width="1200" height="190" role="img" aria-labelledby="t d">
+  <title id="t">Engineering approach</title>
+  <desc id="d">Contracts first, safe migrations, tested boundaries, living docs, accessible and secure defaults</desc>
+  <style>
+    .h { font: 600 17px 'Segoe UI','SF Pro Text','Helvetica Neue',Arial,sans-serif; fill: #f5f7ff; }
+    .p { font: 400 13px 'Segoe UI','SF Pro Text','Helvetica Neue',Arial,sans-serif; fill: #b4bde6; }
+  </style>
+  <g>
+    <g transform="translate(0 0)">
+      <rect x="0.5" y="0.5" width="226" height="189" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="24" y="0.5" width="44" height="3" rx="1.5" fill="#8b7bff"/>
+      <g transform="translate(24 28)"><rect width="40" height="40" rx="11" fill="#8b7bff" fill-opacity="0.16"/><g fill="none" stroke="#8b7bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 13 L8 20 L15 27 M25 13 L32 20 L25 27 M22 10 L18 30"/></g></g>
+      <text class="h" x="24" y="102">Contracts first</text>
+      <text class="p" x="24" y="128">Interfaces are specified</text>
+      <text class="p" x="24" y="148">before they are built</text>
+    </g>
+    <g transform="translate(243 0)">
+      <rect x="0.5" y="0.5" width="226" height="189" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="24" y="0.5" width="44" height="3" rx="1.5" fill="#2dd4bf"/>
+      <g transform="translate(24 28)"><rect width="40" height="40" rx="11" fill="#2dd4bf" fill-opacity="0.16"/><g fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="22" height="7" rx="2"/><rect x="9" y="17" width="22" height="7" rx="2"/><rect x="9" y="25" width="22" height="7" rx="2"/></g></g>
+      <text class="h" x="24" y="102">Safe migrations</text>
+      <text class="p" x="24" y="128">Versioned schema changes</text>
+      <text class="p" x="24" y="148">instead of manual edits</text>
+    </g>
+    <g transform="translate(486 0)">
+      <rect x="0.5" y="0.5" width="226" height="189" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="24" y="0.5" width="44" height="3" rx="1.5" fill="#4f9dff"/>
+      <g transform="translate(24 28)"><rect width="40" height="40" rx="11" fill="#4f9dff" fill-opacity="0.16"/><g fill="none" stroke="#4f9dff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="20" cy="20" r="12"/><path d="M14 20.5 L18.5 25 L27 15.5"/></g></g>
+      <text class="h" x="24" y="102">Tested boundaries</text>
+      <text class="p" x="24" y="128">Unit and integration tests</text>
+      <text class="p" x="24" y="148">on the critical paths</text>
+    </g>
+    <g transform="translate(729 0)">
+      <rect x="0.5" y="0.5" width="226" height="189" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="24" y="0.5" width="44" height="3" rx="1.5" fill="#8b7bff"/>
+      <g transform="translate(24 28)"><rect width="40" height="40" rx="11" fill="#8b7bff" fill-opacity="0.16"/><g fill="none" stroke="#8b7bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8 H24 L30 14 V32 H12 Z M24 8 V14 H30 M16 21 H26 M16 26 H26"/></g></g>
+      <text class="h" x="24" y="102">Living docs</text>
+      <text class="p" x="24" y="128">Architecture notes and API</text>
+      <text class="p" x="24" y="148">references beside the code</text>
+    </g>
+    <g transform="translate(972 0)">
+      <rect x="0.5" y="0.5" width="226" height="189" rx="14" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.14"/>
+      <rect x="24" y="0.5" width="44" height="3" rx="1.5" fill="#2dd4bf"/>
+      <g transform="translate(24 28)"><rect width="40" height="40" rx="11" fill="#2dd4bf" fill-opacity="0.16"/><g fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 L31 11 V20 C31 27 26 31 20 34 C14 31 9 27 9 20 V11 Z M15 20 L19 24 L25 16"/></g></g>
+      <text class="h" x="24" y="102">Accessible, secure</text>
+      <text class="p" x="24" y="128">Strict security headers,</text>
+      <text class="p" x="24" y="148">keyboard and motion support</text>
+    </g>
+  </g>
+</svg>

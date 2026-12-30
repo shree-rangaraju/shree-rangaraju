@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" width="1200" height="120" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="w1" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#8b7bff"/><stop offset="0.5" stop-color="#4f9dff"/><stop offset="1" stop-color="#2dd4bf"/></linearGradient>
+    <linearGradient id="fade" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="1"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="m"><rect width="1200" height="120" fill="url(#fade)"/></mask>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .a { animation: drift 18s linear infinite; }
+      .b { animation: drift 26s linear infinite reverse; }
+      .c { animation: drift 34s linear infinite; }
+    }
+    @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-600px); } }
+  </style>
+  <g mask="url(#m)">
+    <g class="c" opacity="0.18"><path fill="url(#w1)" d="M0 50 C150 20,450 80,600 50 C750 20,1050 80,1200 50 C1350 20,1650 80,1800 50 C1950 20,2250 80,2400 50 V120 H0 Z"/></g>
+    <g class="b" opacity="0.26"><path fill="url(#w1)" d="M0 66 C150 40,450 92,600 66 C750 40,1050 92,1200 66 C1350 40,1650 92,1800 66 C1950 40,2250 92,2400 66 V120 H0 Z"/></g>
+    <g class="a" opacity="0.38"><path fill="url(#w1)" d="M0 82 C150 62,450 102,600 82 C750 62,1050 102,1200 82 C1350 62,1650 102,1800 82 C1950 62,2250 102,2400 82 V120 H0 Z"/></g>
+  </g>
+</svg>
